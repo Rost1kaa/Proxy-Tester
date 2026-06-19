@@ -1,4 +1,4 @@
-# Proxy Tester by Rost1kaa 🚀
+# Proxy Tester by Rost1kaa
 
 A lightning-fast, asynchronous proxy tester written in Python. It allows you to efficiently check hundreds of proxies simultaneously and saves the working ones into a clean, timestamped output file.
 
